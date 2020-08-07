@@ -1,5 +1,12 @@
 ## Featurelist
 
+- online configuration
+- own update process
+- calibration and setting Userinterface (WebApp)
+- self test interface
+- offline mode to save datasets
+- debug mode
+
 ### Measure data from:
 
 - DS18B20 (Temperature)
@@ -29,7 +36,7 @@
 - audio_duration: 10 **(Seconds that the system collects audio data)**
 - audio_fs: 8000 **(Samplerate for the Microphone)**
 
-Process (in words):
+### Process (in words):
 
 1. if debug is on: send following debug information:
 
