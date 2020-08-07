@@ -47,6 +47,7 @@
 
 2. check if system has valid access token
 3. write online status (true or false)
+ 1. if online: synchronise configuration with online config if exists
 4. check if ignore_error
 5. append sensors from config list
 6. start get sensor data
