@@ -36,6 +36,17 @@
 - audio_duration: 10 **(Seconds that the system collects audio data)**
 - audio_fs: 8000 **(Samplerate for the Microphone)**
 
+### Error messages:
+
+`Failed to initialize [SENSOR]` : Sensor is broken or the wiring is not correct <br>
+`Cannot get Scale data: [ERROR MESSAGE]` : Something is wrong with the wiring of the scale or the load cell is broken <br>
+`Failed to insert log files: [ERROR MESSAGE]` : Writing the log file failed <br>
+`Failed to read log files: [ERROR MESSAGE]` : Reading the log file failed <br>
+`Failed to post log files: [ERROR MESSAGE]` : Exception while posting the Log file. Broken pipe or something like that <br>
+`[SENSOR] failed` : Sensor is broken or sends no valid data (Similar to "Failed to initialize [SENSOR]" <br>
+`Too many errors: reboot system!` : Failed attempts of the System is >= "attempts_before_restart" in the config. This happen, if a Sensor failed. The system remembers the sensor and excludes it at the next restart 
+
+
 ### Process (in words):
 
 1. if debug is on: send following debug information:
